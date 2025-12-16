@@ -4,6 +4,30 @@ This directory contains demo scripts for setting up and testing Kubernetes envir
 
 ## Available Scripts
 
+### MVP Deployment Scripts
+
+Complete MVP deployment with ArgoCD:
+
+- **`mvp-deploy.sh`** - Deploy MVP application (Linux/macOS)
+- **`mvp-deploy.ps1`** - Deploy MVP application (Windows)
+- **`mvp-test.sh`** - Test and access MVP application (Linux/macOS)
+- **`mvp-test.ps1`** - Test and access MVP application (Windows)
+- **`mvp-demo-sync.sh`** - Demonstrate auto-sync and self-heal (Linux/macOS)
+- **`mvp-demo-sync.ps1`** - Demonstrate auto-sync and self-heal (Windows)
+
+**Usage:**
+```bash
+# Linux/macOS
+./mvp-deploy.sh      # Deploy the application
+./mvp-test.sh        # Test and access
+./mvp-demo-sync.sh   # Demo auto-sync
+
+# Windows PowerShell
+.\mvp-deploy.ps1      # Deploy the application
+.\mvp-test.ps1        # Test and access
+.\mvp-demo-sync.ps1   # Demo auto-sync
+```
+
 ### k3d Demo Scripts
 
 Basic k3d cluster demonstration with Hello World application:
