@@ -10,23 +10,24 @@ Complete MVP deployment with ArgoCD:
 
 - **`mvp-deploy.sh`** - Deploy MVP application (Linux/macOS)
 - **`mvp-deploy.ps1`** - Deploy MVP application (Windows)
-- **`mvp-test.sh`** - Test and access MVP application (Linux/macOS)
-- **`mvp-test.ps1`** - Test and access MVP application (Windows)
-- **`mvp-demo-sync.sh`** - Demonstrate auto-sync and self-heal (Linux/macOS)
-- **`mvp-demo-sync.ps1`** - Demonstrate auto-sync and self-heal (Windows)
 
 **Usage:**
 ```bash
 # Linux/macOS
-./mvp-deploy.sh      # Deploy the application
-./mvp-test.sh        # Test and access
-./mvp-demo-sync.sh   # Demo auto-sync
+chmod +x mvp-deploy.sh
+./mvp-deploy.sh
 
 # Windows PowerShell
-.\mvp-deploy.ps1      # Deploy the application
-.\mvp-test.ps1        # Test and access
-.\mvp-demo-sync.ps1   # Demo auto-sync
+.\mvp-deploy.ps1
 ```
+
+**What it does:**
+1. Checks ArgoCD is running
+2. Creates namespace for application
+3. Creates ArgoCD application from manifest
+4. Waits for synchronization
+5. Shows deployment status
+6. Offers to setup port-forward for access
 
 ### k3d Demo Scripts
 
