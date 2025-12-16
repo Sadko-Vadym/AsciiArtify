@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# Docker/Podman
+.dockerignore
+
+# Environment variables
+.env
+.env.local
+
+# Documentation build
+docs/_build/
+
