@@ -12,6 +12,9 @@ AsciiArtify is developing a new software product for converting images to ASCII 
 AsciiArtify/
 ├── doc/
 │   └── Concept.md          # Project concept and comparison analysis
+├── demo/
+│   ├── demo-k3d.sh         # Demo script for Linux/macOS
+│   └── demo-k3d.ps1        # Demo script for Windows
 ├── README.md                # This file
 └── .gitignore              # Git ignore rules
 ```
